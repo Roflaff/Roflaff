@@ -40,7 +40,18 @@ When an answer is wrong, I start by working out whether retrieval or generation 
 | **LLM observability** | Prometheus and Grafana for vLLM serving, Langfuse trace analysis |
 | **Generative audio** | LoRA fine-tuning of AudioLDM ([paper](#논문)) |
 
+**Current project.** The welfare-administration track of Korea's Public AX Project (run by the Ministry of Science and ICT and NIPA): *AI-based public welfare guidance solution*, carried out by METABUILD with the Ministry of Health and Welfare and the Korea Social Security Information Service. I work on the RAG agent that answers welfare questions from guidelines and statutes with sources, and on its evaluation.
+
 </details>
+
+## 프로젝트
+
+> **AI 기반 대국민 복지안내 솔루션 개발 및 실증** (2025~2026)<br>
+> 과학기술정보통신부와 정보통신산업진흥원(NIPA)의 공공 AX 프로젝트 가운데 복지행정 과제입니다. 보건복지부, 한국사회보장정보원과 협업하고 메타빌드가 수행기관입니다.
+>
+> 복지급여 신청부터 사후관리까지 복지행정 업무를 돕는 AI 서비스를 만들어 시범 지자체에서 실증합니다. 저는 복지 제도 질문에 지침과 법령 문서를 검색해 출처와 함께 답하는 RAG 에이전트와 그 평가를 맡고 있습니다.
+>
+> 관련 기사: [수행기관 선정 (바이라인네트워크, 2025.10)](https://byline.network/2025/10/20-491/), [복지행정 AI 에이전트 개발 현황 (전자신문, 2026.04)](https://www.etnews.com/20260429000238)
 
 ## 논문
 
@@ -51,14 +62,6 @@ When an answer is wrong, I start by working out whether retrieval or generation 
 > 텍스트-음악 생성 모델 AudioLDM을 LoRA로 파인튜닝해 힙합 장르의 생성 품질을 높이고, CLAP, KAD, 청취 평가(MOS)로 검증했습니다.
 >
 > <a href="https://www.mdpi.com/2076-3417/15/15/8646"><img src="https://img.shields.io/badge/%EB%85%BC%EB%AC%B8-MDPI-1D4B8F?style=flat-square&amp;logo=doi&amp;logoColor=white" alt="논문"></a> <a href="https://github.com/2025-comprehensive-design/AudioLDM-with-LoRA"><img src="https://img.shields.io/badge/%EC%BD%94%EB%93%9C-AudioLDM--with--LoRA-4F5BD5?style=flat-square&amp;logo=github&amp;logoColor=white" alt="코드"></a>
-
-## 공개 저장소
-
-| 저장소 | 설명 |
-|:--|:--|
-| [**AudioLDM-with-LoRA**](https://github.com/2025-comprehensive-design/AudioLDM-with-LoRA) | 위 논문의 LoRA 파인튜닝 코드 |
-| [**Sentinel**](https://github.com/Roflaff/Sentinel) | Prometheus와 Grafana로 시스템 지표(CPU, GPU, 디스크)를 모으고 보여 주는 모니터링 구성 |
-| [**FastAPI-BE-template**](https://github.com/Roflaff/FastAPI-BE-template) | Poetry와 Docker 구성을 갖춘 FastAPI 백엔드 템플릿 |
 
 ## 기술 스택
 
