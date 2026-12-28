@@ -7,8 +7,6 @@
 
 <p align="center">
 <a href="mailto:kimsp0317@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
-<a href="https://roflaisathome.tistory.com/"><img src="https://img.shields.io/badge/Tistory-EB531F?style=for-the-badge&amp;logo=tistory&amp;logoColor=white" alt="Tistory"></a>
-<a href="https://velog.io/@rofla/posts"><img src="https://img.shields.io/badge/Velog-20C997?style=for-the-badge&amp;logo=velog&amp;logoColor=white" alt="Velog"></a>
 <a href="https://doi.org/10.3390/app15158646"><img src="https://img.shields.io/badge/Paper-Applied%20Sciences%202025-1D4B8F?style=for-the-badge&amp;logo=doi&amp;logoColor=white" alt="Paper"></a>
 </p>
 
