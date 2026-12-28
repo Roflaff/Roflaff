@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 296" width="1280" height="296" role="img" aria-label="김선표 (Kim Seonpyo). LLM 에이전트와 RAG를 만들고, 숫자로 검증합니다.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8F9FF"/>
+      <stop offset="1" stop-color="#E9EEFF"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#C3CCF2"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="m"><rect x="600" y="0" width="680" height="296" fill="url(#fade)"/></mask>
+    <marker id="a1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#8A94C7"/>
+    </marker>
+    <marker id="a2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#4F5BD5"/>
+    </marker>
+  </defs>
+
+  <rect x="1" y="1" width="1278" height="294" rx="28" fill="url(#bg)" stroke="#D9DFF7"/>
+  <rect x="600" y="1" width="679" height="294" rx="28" fill="url(#dots)" mask="url(#m)"/>
+
+  <g font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','NanumGothic','Segoe UI',system-ui,sans-serif">
+    <!-- 왼쪽: 이름과 한 줄 소개 -->
+    <text x="72" y="68" font-size="16" font-weight="700" letter-spacing="2.4" fill="#4F5BD5">LLM AGENTS  /  RAG  /  EVALUATION  /  OBSERVABILITY</text>
+    <text x="70" y="148" font-size="74" font-weight="800" fill="#0F172A">김선표<tspan dx="20" font-size="30" font-weight="500" fill="#64748B">Kim Seonpyo</tspan></text>
+    <text x="72" y="200" font-size="25" font-weight="500" fill="#334155">LLM 에이전트와 RAG를 만들고, 숫자로 검증합니다.</text>
+    <text x="72" y="238" font-size="16" font-weight="500" letter-spacing="0.6" fill="#64748B">METABUILD  ·  Seoul, Korea</text>
+
+    <!-- 오른쪽: 질의 → 검색 → 답변 → 평가, 그리고 평가에서 검색으로 돌아가는 고리 -->
+    <g font-size="13.5" font-weight="700" letter-spacing="1.4" fill="#64748B" text-anchor="middle">
+      <text x="781" y="76">QUERY</text>
+      <text x="911" y="76">RETRIEVE</text>
+      <text x="1041" y="76">GENERATE</text>
+      <text x="1171" y="76">EVALUATE</text>
+    </g>
+    <g stroke="#8A94C7" stroke-width="2" fill="none">
+      <path d="M838 119 H851" marker-end="url(#a1)"/>
+      <path d="M968 119 H981" marker-end="url(#a1)"/>
+      <path d="M1098 119 H1111" marker-end="url(#a1)"/>
+    </g>
+    <g font-size="22" font-weight="700" text-anchor="middle">
+      <rect x="728" y="92" width="106" height="54" rx="27" fill="#FFFFFF" stroke="#CBD3F5" stroke-width="1.5"/>
+      <text x="781" y="127" fill="#1E293B">질의</text>
+      <rect x="858" y="92" width="106" height="54" rx="27" fill="#FFFFFF" stroke="#CBD3F5" stroke-width="1.5"/>
+      <text x="911" y="127" fill="#1E293B">검색</text>
+      <rect x="988" y="92" width="106" height="54" rx="27" fill="#FFFFFF" stroke="#CBD3F5" stroke-width="1.5"/>
+      <text x="1041" y="127" fill="#1E293B">답변</text>
+      <rect x="1118" y="92" width="106" height="54" rx="27" fill="#4F5BD5"/>
+      <text x="1171" y="127" fill="#FFFFFF">평가</text>
+    </g>
+    <path d="M1171 153 C1171 214, 911 214, 911 157" fill="none" stroke="#4F5BD5" stroke-width="2" stroke-dasharray="5 6" stroke-linecap="round" marker-end="url(#a2)"/>
+    <text x="1041" y="234" font-size="18" font-weight="600" fill="#64748B" text-anchor="middle">재고, 고치고, 다시 잽니다</text>
+  </g>
+</svg>
