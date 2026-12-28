@@ -6,10 +6,10 @@
 </p>
 
 <p align="center">
-<a href="mailto:kimsp0317@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" height="26" alt="Email"></a>
-<a href="https://roflaisathome.tistory.com/"><img src="https://img.shields.io/badge/Tistory-EB531F?style=flat-square&amp;logo=tistory&amp;logoColor=white" height="26" alt="Tistory"></a>
-<a href="https://velog.io/@rofla/posts"><img src="https://img.shields.io/badge/Velog-20C997?style=flat-square&amp;logo=velog&amp;logoColor=white" height="26" alt="Velog"></a>
-<a href="https://doi.org/10.3390/app15158646"><img src="https://img.shields.io/badge/Paper-Applied%20Sciences%202025-1D4B8F?style=flat-square&amp;logo=doi&amp;logoColor=white" height="26" alt="Paper"></a>
+<a href="mailto:kimsp0317@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
+<a href="https://roflaisathome.tistory.com/"><img src="https://img.shields.io/badge/Tistory-EB531F?style=for-the-badge&amp;logo=tistory&amp;logoColor=white" alt="Tistory"></a>
+<a href="https://velog.io/@rofla/posts"><img src="https://img.shields.io/badge/Velog-20C997?style=for-the-badge&amp;logo=velog&amp;logoColor=white" alt="Velog"></a>
+<a href="https://doi.org/10.3390/app15158646"><img src="https://img.shields.io/badge/Paper-Applied%20Sciences%202025-1D4B8F?style=for-the-badge&amp;logo=doi&amp;logoColor=white" alt="Paper"></a>
 </p>
 
 ## 소개
@@ -52,7 +52,7 @@ When an answer is wrong, I start by working out whether retrieval or generation 
 >
 > 텍스트-음악 생성 모델 AudioLDM을 LoRA로 파인튜닝해 힙합 장르의 생성 품질을 높이고, CLAP, KAD, 청취 평가(MOS)로 검증했습니다.
 >
-> <a href="https://www.mdpi.com/2076-3417/15/15/8646"><img src="https://img.shields.io/badge/%EB%85%BC%EB%AC%B8-MDPI-1D4B8F?style=flat-square&amp;logo=doi&amp;logoColor=white" height="22" alt="논문"></a> <a href="https://github.com/2025-comprehensive-design/AudioLDM-with-LoRA"><img src="https://img.shields.io/badge/%EC%BD%94%EB%93%9C-AudioLDM--with--LoRA-4F5BD5?style=flat-square&amp;logo=github&amp;logoColor=white" height="22" alt="코드"></a>
+> <a href="https://www.mdpi.com/2076-3417/15/15/8646"><img src="https://img.shields.io/badge/%EB%85%BC%EB%AC%B8-MDPI-1D4B8F?style=flat-square&amp;logo=doi&amp;logoColor=white" alt="논문"></a> <a href="https://github.com/2025-comprehensive-design/AudioLDM-with-LoRA"><img src="https://img.shields.io/badge/%EC%BD%94%EB%93%9C-AudioLDM--with--LoRA-4F5BD5?style=flat-square&amp;logo=github&amp;logoColor=white" alt="코드"></a>
 
 ## 공개 저장소
 
@@ -91,10 +91,10 @@ When an answer is wrong, I start by working out whether retrieval or generation 
 </p>
 
 <p align="center">
-<a href="mailto:ksp317@naver.com"><img src="https://img.shields.io/badge/Naver%20Mail-03C75A?style=flat-square&amp;logo=naver&amp;logoColor=white" height="22" alt="Naver Mail"></a>
-<a href="https://www.instagram.com/rofla_ff/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&amp;logo=instagram&amp;logoColor=white" height="22" alt="Instagram"></a>
-<a href="https://www.discord.com/users/512831343332294659"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&amp;logo=discord&amp;logoColor=white" height="22" alt="Discord"></a>
-<a href="https://www.facebook.com/sunpyu.kim/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&amp;logo=facebook&amp;logoColor=white" height="22" alt="Facebook"></a>
-<a href="https://open.kakao.com/o/s90NrKAh"><img src="https://img.shields.io/badge/KakaoTalk-FFCD00?style=flat-square&amp;logo=kakaotalk&amp;logoColor=black" height="22" alt="KakaoTalk"></a>
-<a href="https://soundcloud.com/d8fugmhwidri"><img src="https://img.shields.io/badge/SoundCloud-FF5500?style=flat-square&amp;logo=soundcloud&amp;logoColor=white" height="22" alt="SoundCloud"></a>
+<a href="mailto:ksp317@naver.com"><img src="https://img.shields.io/badge/Naver%20Mail-03C75A?style=flat-square&amp;logo=naver&amp;logoColor=white" alt="Naver Mail"></a>
+<a href="https://www.instagram.com/rofla_ff/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&amp;logo=instagram&amp;logoColor=white" alt="Instagram"></a>
+<a href="https://www.discord.com/users/512831343332294659"><img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&amp;logo=discord&amp;logoColor=white" alt="Discord"></a>
+<a href="https://www.facebook.com/sunpyu.kim/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat-square&amp;logo=facebook&amp;logoColor=white" alt="Facebook"></a>
+<a href="https://open.kakao.com/o/s90NrKAh"><img src="https://img.shields.io/badge/KakaoTalk-FFCD00?style=flat-square&amp;logo=kakaotalk&amp;logoColor=black" alt="KakaoTalk"></a>
+<a href="https://soundcloud.com/d8fugmhwidri"><img src="https://img.shields.io/badge/SoundCloud-FF5500?style=flat-square&amp;logo=soundcloud&amp;logoColor=white" alt="SoundCloud"></a>
 </p>
