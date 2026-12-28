@@ -5,6 +5,15 @@
 **Dept. of Computer Science and Engineering, Dongguk Univ., Seoul**
 **동국대학교 컴퓨터공학과**
 
+**METABUILD** — LLM Agents · RAG · Evaluation · LLM Observability
+
+#### What I Work On
+
+**LLM Agents & RAG** — LangGraph agents, tool calling over MCP, hybrid search (dense + BM25) with reranking  
+**Evaluation** — LLM-judge pipelines, retrieval gold sets, telling retrieval errors apart from generation errors  
+**LLM Observability** — Prometheus and Grafana for vLLM serving, Langfuse traces  
+**Generative Audio** — LoRA fine-tuning of AudioLDM ([paper](#papers))
+
 <!-- #### About Me
 배포 링크 적어두기 -->
 
@@ -16,7 +25,7 @@
 [![Velog's GitHub stats](https://velog-readme-stats.vercel.app/api/badge?name=rofla)](https://velog.io/@rofla/posts) 
 
 ##### E-mail
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kimsp0317@gmail.com) [![Nave](https://img.shields.io/badge/Naver-03C75A?style=for-the-badge&logo=naver&logoColor=white)](mailto:ksp317@naver.com) 
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kimsp0317@gmail.com) [![Naver](https://img.shields.io/badge/Naver-03C75A?style=for-the-badge&logo=naver&logoColor=white)](mailto:ksp317@naver.com) 
 
 ##### SNS
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/rofla_ff/) [![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)](https://www.discord.com/users/512831343332294659) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://www.facebook.com/sunpyu.kim/) [![KakaoTalk](https://img.shields.io/badge/kakaotalk-ffcd00.svg?style=for-the-badge&logo=kakaotalk&logoColor=000000)](https://open.kakao.com/o/s90NrKAh) 
@@ -50,6 +59,10 @@
 ### 🤖 AI / ML
 [![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21F?style=for-the-badge&logo=huggingface&logoColor=black)]() 
 [![Diffusers](https://img.shields.io/badge/Diffusers-9059FF?style=for-the-badge&logo=cloudsmith&logoColor=white)]() 
+[![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)]() 
+[![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)]() 
+[![vLLM](https://img.shields.io/badge/vLLM-30A2FF?style=for-the-badge)]() 
+[![Langfuse](https://img.shields.io/badge/Langfuse-0A60B5?style=for-the-badge)]() 
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)]() 
 [![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)]() 
 [![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)]() 
@@ -70,11 +83,18 @@
 [![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)]()
 [![Milvus](https://img.shields.io/badge/Milvus-FF6F00?style=for-the-badge&logo=milvus&logoColor=white)]()
 [![MinIO](https://img.shields.io/badge/MinIO-2563EB.svg?style=for-the-badge&logo=minio&logoColor=white)]() 
+[![OpenSearch](https://img.shields.io/badge/OpenSearch-005EB8?style=for-the-badge&logo=opensearch&logoColor=white)]() 
+[![ClickHouse](https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black)]() 
 
 ### ☁️ Cloud
 [![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)]() 
 [![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)]() 
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)]()
+[![Kubernetes](https://img.shields.io/badge/Kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)]()
+
+### 📈 Observability
+[![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=Prometheus&logoColor=white)]() 
+[![Grafana](https://img.shields.io/badge/Grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white)]()
 
 ### 🖥️ IDE / Notebook
 [![Google Colab](https://img.shields.io/badge/Google%20Colab-%23F9A825.svg?style=for-the-badge&logo=googlecolab&logoColor=white)]() 
